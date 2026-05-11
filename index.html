@@ -1548,6 +1548,10 @@
         <div class="body">
           <div class="ln">
             <span class="prompt">$</span>
+            <span class="cmd">curl -fsSL <span class="arg">https://cookiedclaw.com/install.sh</span> | bash</span>
+          </div>
+          <div class="ln">
+            <span class="prompt">$</span>
             <span class="cmd">claude plugin marketplace add <span class="arg">cookiedclaw/cookiedclaw-claude-code</span></span>
           </div>
           <div class="ln">
@@ -1571,7 +1575,7 @@
       </div>
 
       <div class="copyrow">
-        <button class="copybtn" id="copyBtn" type="button">copy all four</button>
+        <button class="copybtn" id="copyBtn" type="button">copy all five</button>
         <span>then run <code>/cookiedclaw:setup</code> inside CC. or read the source — it's small.</span>
       </div>
     </div>
@@ -1823,6 +1827,7 @@
     const btn = document.getElementById('copyBtn');
     if (!btn) return;
     const cmds =
+      'curl -fsSL https://cookiedclaw.com/install.sh | bash\n' +
       'claude plugin marketplace add cookiedclaw/cookiedclaw-claude-code\n' +
       'claude plugin install cookiedclaw@cookiedclaw-claude-code\n' +
       'mkdir -p ~/cookiedclaw && cd ~/cookiedclaw\n' +
